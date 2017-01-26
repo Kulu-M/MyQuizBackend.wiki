@@ -1,1 +1,1 @@
-http://h2653223.stratoserver.net/api/values
+http://h2653223.stratoserver.net/api/
